@@ -1,33 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Movie Detail Page (Next.js)
 
-## Getting Started
+Bu proje, **The Movie Database (TMDb) API** kullanarak film detaylarını gösteren bir Next.js sayfasıdır.  
 
-First, run the development server:
+## Özellikler
+
+- Film detaylarını `id` parametresine göre getirir.
+- Arka plan olarak filmin **backdrop** veya **poster** görselini gösterir.
+- Film başlığı, açıklaması, puanı ve çıkış tarihi görüntülenir.
+- Basit bir “Trail” butonu hover efekti ile eklenmiştir.
+- Responsive ve modern tasarım için Tailwind CSS kullanılmıştır.
 
 ```bash
+git clone
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+[http://localhost:3000](http://localhost:3000)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+<img width="1903" height="855" alt="Ekran görüntüsü 2025-09-13 230424" src="https://github.com/user-attachments/assets/e192bd98-155b-4dd8-b130-59c2278b9993" />
+<img width="1885" height="865" alt="Ekran görüntüsü 2025-09-13 230433" src="https://github.com/user-attachments/assets/065e16d9-b554-4643-a13f-fcce6845ad11" />
+<img width="1878" height="887" alt="Ekran görüntüsü 2025-09-13 230440" src="https://github.com/user-attachments/assets/6aa6e371-ecc0-4804-b743-e88f3beab62f" />
+<img width="1880" height="578" alt="Ekran görüntüsü 2025-09-13 230457" src="https://github.com/user-attachments/assets/e2fa171b-f6e0-45cb-97dd-9eaece6f3c0f" />
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel
 
