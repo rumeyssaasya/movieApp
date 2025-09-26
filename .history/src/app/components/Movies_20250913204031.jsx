@@ -1,0 +1,19 @@
+"use client"
+import React from 'react'
+import Image from "next/image";
+
+const Movies = ({dt}) => {
+    console.log(dt,"dt")
+  return (
+    <div className='min-w-[400px] h-[300px]'>
+        <Image 
+        src={`https://image.tmdb.org/t/p/original/${dt.backdrop_path || dt.poster.path}`} 
+        alt={dt.title}
+        width={200}
+        height={200}/>
+        <h2>{dt.title}</h2>
+    </div>
+  )
+}
+
+export default Movies

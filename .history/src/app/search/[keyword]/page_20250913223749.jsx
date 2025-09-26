@@ -1,0 +1,12 @@
+import React from 'react'
+
+const Page = async({params}) => {
+    const keyword = params.keyword;
+    const res = await fetch(`https://api.themoviedb.org/3/search/movie?api_key=d4c14bd6122ff3867551a57c3eb6a225&query=${keyword}&language=en-US&include_adult=false`)
+    console.log(keyword)
+  return (
+    <div>page</div>
+  )
+}
+
+export default Page

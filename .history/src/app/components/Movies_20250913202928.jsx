@@ -1,0 +1,15 @@
+"use client"
+import React from 'react'
+
+const Movies = ({dt}) => {
+    const imgUrl = `https://image.tmdb.org/t/p/${dt.backdrop_path}`
+    console.log(dt,"dt")
+  return (
+    <div className='min-w-[400px] h-[300px]'>
+        <Image src={imgUrl}/>
+        <h2>{dt.title}</h2>
+    </div>
+  )
+}
+
+export default Movies
